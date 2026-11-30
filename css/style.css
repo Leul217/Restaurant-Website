@@ -1,0 +1,386 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9F0;
+    color: #542D20;
+}
+header {
+    background-color: #542D20;
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #FFF9F0;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav ul a {
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #D97736;
+}
+nav > a:last-child {
+    background-color: #D97736;
+    color: #FFF9F0;
+    padding: 12px 22px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav > a:last-child:hover {
+    background-color: #A94F2B;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 50px;
+    gap: 40px;
+}
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+.hero-content h4 {
+    color: #A94F2B;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+.hero-buttons a {
+    background-color: #A94F2B;
+    color: #FFF9F0;
+    padding: 14px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.hero-buttons a:hover {
+    background-color: #542D20;
+}
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 50px;
+}
+
+.welcome-image {
+    flex: 1;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.welcome-content {
+    flex: 1;
+}
+.welcome-content h4 {
+    color: #A94F2B;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.welcome-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.welcome-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.welcome-content a {
+    display: inline-block;
+    background-color: #A94F2B;
+    color: #FFF9F0;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.featured-dishes {
+    padding: 80px 50px;
+    background-color: #F5E9D5;
+}
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h4 {
+    color: #A94F2B;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    background-color: #FFF9F0;
+    width: 250px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.food-card h3 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.food-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.food-card h4 {
+    color: #A94F2B;
+    font-size: 20px;
+}
+.food-card {
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+.featured-dishes > a {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    background-color: #542D20;
+    color: #FFF9F0;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.featured-dishes > a:hover {
+    background-color: #A94F2B;
+}
+.why-choose-us {
+    padding: 80px 50px;
+}
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    background-color: #F5E9D5;
+    border-radius: 8px;
+    text-align: center;
+}
+.feature h3 {
+    font-size: 21px;
+    color: #542D20;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+.cta-section {
+    background-color: #542D20;
+    color: #FFF9F0;
+    text-align: center;
+    padding: 80px 30px;
+}
+
+.cta-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.cta-section a {
+    display: inline-block;
+    background-color: #D97736;
+    color: #FFF9F0;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta-section a:hover {
+    background-color: #A94F2B;
+}
+.footer {
+    background-color: #2D1913;
+    color: #FFF9F0;
+    padding: 60px 50px 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.footer-about,
+.footer-links,
+.footer-contact {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.footer h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #FFF9F0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #D97736;
+}
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #75594D;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .welcome {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-image,
+    .welcome-image {
+        width: 100%;
+    }
+
+    .featured-dishes,
+    .why-choose-us {
+        padding: 50px 20px;
+    }
+
+    .cta-section {
+        padding: 50px 20px;
+    }
+
+    .footer {
+        padding: 50px 20px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
