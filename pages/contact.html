@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservation | The Urban Plate</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>The Urban Plate</h2>
+
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <section class="menu-hero">
+        <h1>Contact & Reservations</h1>
+        <p>We would love to hear from you. Book your table or get in touch.</p>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="section-heading">
+            <h4>GET IN TOUCH</h4>
+            <h2>Contact Us</h2>
+            <p>Have a question or want to reserve a table? Send us a message.</p>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h2>Visit Our Restaurant</h2>
+
+                <p><strong>Address:</strong> Addis Ababa, Ethiopia</p>
+                <p><strong>Phone:</strong> +251 911 000 000</p>
+                <p><strong>Email:</strong> info@urbanplate.com</p>
+                <p><strong>Opening Hours:</strong> Monday - Sunday, 9:00 AM - 10:00 PM</p>
+            </div>
+
+            <div class="contact-form">
+
+                <h2>Reserve a Table</h2>
+
+                <form>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7">7 Guests</option>
+                        <option value="8">8 Guests</option>
+                    </select>
+
+                    <label for="date">Reservation Date</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="time">Reservation Time</label>
+                    <input type="time" id="time" name="time" required>
+
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special requests?"></textarea>
+
+                    <button type="submit">Book a Table</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Urban Plate. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
